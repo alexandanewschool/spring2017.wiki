@@ -5,6 +5,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2017)!
 * [Class 2](https://docs.google.com/presentation/d/1EC4rbC2CgZqOMNzTaj9GIALhMTALEgZbWIAN69qcohQ/edit?usp=sharing): Command Line, Git/Github, and HTML
 * [Class 3](https://docs.google.com/presentation/d/1HYEmFn7AJjn6TycGqBK6eYfRLn66uM2aox7rBQ4GfJQ/edit?usp=sharing): Learning HTML 
 * [Class 4](https://docs.google.com/presentation/d/1t0gCfiWX_8lcVfmeXnKqGyzWJqgDeGpOnmkVgC5c41g/edit?usp=sharing): CSS Basics Part I
+* [Class 5](https://docs.google.com/presentation/d/12Glj3zEgcQN-XC0_DZATtemlYvQp5OTE_wcJ1jnFVeU/edit?usp=sharing): CSS Basics Part II
 
 **Other Resources**
 * Practice with the command line [here](https://www.codecademy.com/learn).
