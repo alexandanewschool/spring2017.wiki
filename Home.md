@@ -6,6 +6,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2017)!
 * [Class 3](https://docs.google.com/presentation/d/1HYEmFn7AJjn6TycGqBK6eYfRLn66uM2aox7rBQ4GfJQ/edit?usp=sharing): Learning HTML 
 * [Class 4](https://docs.google.com/presentation/d/1t0gCfiWX_8lcVfmeXnKqGyzWJqgDeGpOnmkVgC5c41g/edit?usp=sharing): CSS Basics Part I
 * [Class 5](https://docs.google.com/presentation/d/12Glj3zEgcQN-XC0_DZATtemlYvQp5OTE_wcJ1jnFVeU/edit?usp=sharing): CSS Basics Part II
+* [Class 6](https://docs.google.com/presentation/d/1LrzfEX-cx_7P83TefU0vz9_45i0kl6PiLJl3woTUAaA/edit?usp=sharing): Responsive design using CSS
 
 **Other Resources**
 * Practice with the command line [here](https://www.codecademy.com/learn).
