@@ -9,7 +9,8 @@ Welcome to the Web Fundamentals for Journalists (Spring 2017)!
 * [Class 6](https://docs.google.com/presentation/d/1LrzfEX-cx_7P83TefU0vz9_45i0kl6PiLJl3woTUAaA/edit?usp=sharing): Responsive design using CSS
 * [Class 7](https://docs.google.com/presentation/d/1N-Nn6nUjzhRo465DT3XP_ycLVvVgwTo7A_U_T3KsjlI/edit?usp=sharing): CSS Frameworks
 * [Class 8](https://docs.google.com/presentation/d/1WsK8AXaBIJtcYqKUt0tvEH6sDpxg51ubtFjVpGMyb4c/edit?usp=sharing): Beginner Javascript
-*[Class 9](https://docs.google.com/presentation/d/1v-Yr56emWLfgSnbd25YgmWf0N4iTAcnTsM7h-P9dQDs/edit?usp=sharing): Advanced Javascript
+* [Class 9](https://docs.google.com/presentation/d/1v-Yr56emWLfgSnbd25YgmWf0N4iTAcnTsM7h-P9dQDs/edit?usp=sharing): Advanced Javascript
+* [Class 10](https://docs.google.com/presentation/d/1--43t0upfHlA6vYTNiTU_c6mgum8weGn8aXxlGtTaII/edit?usp=sharing): jQuery
 
 **Other Resources**
 * Practice with the command line [here](https://www.codecademy.com/learn).
