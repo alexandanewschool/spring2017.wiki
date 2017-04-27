@@ -11,6 +11,7 @@ Welcome to the Web Fundamentals for Journalists (Spring 2017)!
 * [Class 8](https://docs.google.com/presentation/d/1WsK8AXaBIJtcYqKUt0tvEH6sDpxg51ubtFjVpGMyb4c/edit?usp=sharing): Beginner Javascript
 * [Class 9](https://docs.google.com/presentation/d/1v-Yr56emWLfgSnbd25YgmWf0N4iTAcnTsM7h-P9dQDs/edit?usp=sharing): Advanced Javascript
 * [Class 10](https://docs.google.com/presentation/d/1--43t0upfHlA6vYTNiTU_c6mgum8weGn8aXxlGtTaII/edit?usp=sharing): jQuery
+* [Class 11](https://docs.google.com/presentation/d/1iPoitte5lvidqyNDFrLCG6yU-OLqExJL5ofFUim4nOM/edit?usp=sharing): Charts
 
 **Other Resources**
 * Practice with the command line [here](https://www.codecademy.com/learn).
